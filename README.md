@@ -4,6 +4,9 @@ This simple PCB project provides a standard and flexible test fixture
   for performing 4-point resistance measurements
   with a current source and voltmeter (e.g. K6221 and K2182A, or CS580 and SR860).
   
+
+![3D Board View](low_thermal_4wire_3D.png)
+
 Pad/connection points are provided for a DUT:  
 
 - 1206 resistor footprint  
