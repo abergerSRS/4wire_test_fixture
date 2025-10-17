@@ -43,6 +43,7 @@
 			(layer "F.SilkS"
 				(type "Top Silk Screen")
 				(color "White")
+				(material "Direct Printing")
 			)
 			(layer "F.Paste"
 				(type "Top Solder Paste")
@@ -78,6 +79,7 @@
 			(layer "B.SilkS"
 				(type "Bottom Silk Screen")
 				(color "White")
+				(material "Direct Printing")
 			)
 			(copper_finish "ENIG")
 			(dielectric_constraints no)
@@ -19266,6 +19268,18 @@
 				(thickness 0.1905)
 			)
 			(justify left bottom mirror)
+		)
+	)
+	(gr_text "JLCJLCJLCJLC"
+		(at 73.140702 25.638542 0)
+		(layer "B.SilkS")
+		(uuid "47e8c338-b5ca-4611-8650-057682db1d6a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify bottom mirror)
 		)
 	)
 	(gr_text "F.Paste - Top Solder Paste"
