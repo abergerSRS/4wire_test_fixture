@@ -1,0 +1,11 @@
+# Temporary and Backup
+*auto_saved_files*
+*backups/
+*.lck
+*bak
+fp-info-cache
+
+
+# Outputs
+Gerber/
+Outputs/
